@@ -1,0 +1,2 @@
+102,manoj,21,python
+103,manuu,20,python
