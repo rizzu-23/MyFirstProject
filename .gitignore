@@ -1,0 +1,9 @@
+
+# Ignore compiled Java files
+*.class
+
+# Ignore Eclipse build output
+bin/
+
+# Ignore Maven build output
+target/
